@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BnyScripts - FiveM Script Store</title>
+    <link rel="icon" href="logo.png" type="image/png">
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body id="top">
+    <header>
+        <div class="topbar">
+            <div class="brand">
+                <a href="#top" class="brand-link">
+                    <img src="logo.png" alt="BnyScripts Logo" class="brand-icon">
+                    <span>BnyScripts</span>
+                </a>
+            </div>
+            <div class="topbar-links">
+                <a href="#products">Scripts</a>
+            </div>
+            <div class="topbar-actions">
+                <div class="currency-switcher">
+                    <select id="currency-select" aria-label="Select currency">
+                        <option value="EUR">EUR</option>
+                        <option value="USD">USD</option>
+                        <option value="GBP">GBP</option>
+                        <option value="DKK">DKK</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+        <div class="header-content">
+            <div class="hero-copy">
+                <div class="eyebrow">Scripts</div>
+                <h1>Premium FiveM scripts for every server.</h1>
+                <p>Shop fast-loading scripts with high quality, active support, and easy Tebex checkout.</p>
+            </div>
+            <div class="search-container">
+                <input type="text" id="search" placeholder="Search scripts...">
+                <button id="search-btn"><i class="fas fa-search"></i></button>
+            </div>
+            <div class="store-highlights">
+                <div class="highlight">
+                    <i class="fas fa-tag"></i>
+                    <span>Use code <strong>BNYSCRIPTS2025</strong> for 10% off all paid scripts!</span>
+                </div>
+                <div class="highlight">
+                    <i class="fas fa-shield-alt"></i>
+                    <span>Secure Payments</span>
+                </div>
+                <div class="highlight">
+                    <i class="fas fa-headset"></i>
+                    <span>Active Support</span>
+                </div>
+                <div class="highlight">
+                    <i class="fas fa-rocket"></i>
+                    <span>Fast Delivery</span>
+                </div>
+            </div>
+        </div>
+    </header>
+    <nav>
+        <div id="categories" class="category-tabs">
+            <!-- Categories will be loaded here -->
+        </div>
+    </nav>
+    <main>
+        <div id="loading" class="loading">Loading products...</div>
+        <div id="products" class="product-grid">
+            <!-- Products will be loaded here -->
+        </div>
+        <section class="info-sections">
+            <article id="giftcards" class="info-panel">
+                <h2>Gift Cards</h2>
+                <p>Offer custom gift cards and store credit to your community. Great for giveaways, bundles and returning customers.</p>
+            </article>
+            <article id="docs" class="info-panel">
+                <h2>Terms & Conditions</h2>
+                <p>Read our store terms for purchase policy, license details and support rules.</p>
+                <a class="panel-link" href="terms.html">Open Terms & Conditions</a>
+            </article>
+            <article id="support" class="info-panel">
+                <h2>Support</h2>
+                <p>Connect on Discord and open a ticket to report bugs or problems. Describe the issue clearly so we can help you faster.</p>
+                <a class="panel-link discord-btn" href="https://discord.gg/bnyscripts" target="_blank" rel="noreferrer noopener">
+                    <i class="fab fa-discord"></i> Connect on Discord
+                </a>
+            </article>
+        </section>
+    </main>
+    <div id="product-modal" class="modal hidden">
+        <div class="modal-backdrop" id="modal-backdrop"></div>
+        <div class="modal-content">
+            <button class="modal-close" id="modal-close"><i class="fas fa-times"></i></button>
+            <div class="modal-image-wrapper">
+                <img id="modal-image" src="" alt="">
+            </div>
+            <div class="modal-body">
+                <div class="modal-header-row">
+                    <span class="modal-category" id="modal-category"></span>
+                    <span class="modal-type" id="modal-type"></span>
+                </div>
+                <div class="modal-title-row">
+                    <h2 id="modal-title"></h2>
+                    <div class="modal-price" id="modal-price"></div>
+                </div>
+                <div class="modal-main-grid">
+                    <div class="modal-left">
+                        <p id="modal-description"></p>
+                    </div>
+                    <div class="modal-right">
+                        <div class="feature-box">
+                            <h3>Features</h3>
+                            <ul id="modal-features"></ul>
+                        </div>
+                        <div class="feature-box">
+                            <h3>Details</h3>
+                            <ul class="modal-details-list">
+                                <li><i class="fas fa-check"></i> Live updates</li>
+                                <li><i class="fas fa-check"></i> Tebex checkout</li>
+                                <li><i class="fas fa-check"></i> Active support</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <button class="btn modal-buy" id="modal-buy"><i class="fas fa-shopping-cart"></i>Checkout</button>
+            </div>
+        </div>
+    </div>
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2026 BnyScripts. Powered by Tebex.</p>
+            <div class="footer-links">
+                <a href="about.html">About</a>
+                <a href="https://discord.gg/pfNhzuXPRN">Support</a>
+                <a href="terms.html">Terms</a>
+            </div>
+        </div>
+    </footer>
+    <script src="https://js.tebex.io/v1/tebex.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
